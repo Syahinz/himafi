@@ -11,6 +11,10 @@
   --color-neutralblack: #181717;
   --color-neutralwhite: #f9f9f9;
 
+  --color-ksh-primary: #fee157;
+  --color-ksh-secondary: #0e0c0c;
+  
+
   /* font */
   --font-heading: "Montserrat", sans-serif;
   --font-subhead: "Playfair", serif;
